@@ -250,7 +250,7 @@ jobs:
       # Keep the publisher implementation in the composite action. This
       # workflow only owns the job boundary and artifact handoff.
       - id: quill
-        uses: TheOutdoorProgrammer/quill@e2b2edfcf07ab436b938aa5c3c213780b83cf034
+        uses: TheOutdoorProgrammer/quill@68586e81ddd7a75a447caf89a1e1afffadcfcd66
         with:
           bump: ${{ inputs.bump }}
           scope: ${{ inputs.scope }}
