@@ -47,7 +47,7 @@ jobs:
             echo "not gofmt'd:"; echo "$unformatted"; exit 1
           fi
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           # Release binaries still use Go 1.26 and reject a Go 1.27 module.
           install-mode: goinstall
